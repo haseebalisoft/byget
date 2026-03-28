@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Wallet, Activity } from 'lucide-react';
 
@@ -33,18 +34,24 @@ export default function Hero() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
-                    <button className="w-full sm:w-auto relative group inline-flex items-center justify-center bg-gradient-to-r from-primary to-secondary hover:from-primary-light hover:to-primary text-white px-8 py-4 rounded-2xl font-semibold text-lg transition-all transform hover:scale-105 neon-border">
+                    <Link
+                        to="/home"
+                        className="w-full sm:w-auto relative group inline-flex items-center justify-center bg-gradient-to-r from-primary to-secondary hover:from-primary-light hover:to-primary text-white px-8 py-4 rounded-2xl font-semibold text-lg transition-all transform hover:scale-105 neon-border"
+                    >
                         <Activity className="mr-2 h-5 w-5" />
                         <span>Start Mining</span>
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                    </button>
+                    </Link>
 
-                    <button className="w-full sm:w-auto p-[1.5px] rounded-2xl bg-gradient-to-r from-white/20 to-white/5 hover:from-primary-light hover:to-secondary transition-all group overflow-hidden touch-manipulation">
+                    <Link
+                        to="/login"
+                        className="w-full sm:w-auto p-[1.5px] rounded-2xl bg-gradient-to-r from-white/20 to-white/5 hover:from-primary-light hover:to-secondary transition-all group overflow-hidden touch-manipulation"
+                    >
                         <div className="inline-flex items-center justify-center w-full bg-dark/90 backdrop-blur-md px-8 py-4 rounded-2xl font-semibold text-lg text-white group-hover:bg-dark/60 transition-colors">
                             <Wallet className="mr-2 h-5 w-5 text-gray-400 group-hover:text-primary-light transition-colors" />
                             <span>Connect Wallet</span>
                         </div>
-                    </button>
+                    </Link>
                 </div>
             </motion.div>
 
